@@ -7,7 +7,7 @@
 </ul>
 
 <p>Return<em> the matrix</em> <code>mat</code><em> after performing every query.</em></p>
-
+<p></p>
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
 <img alt="" src="https://assets.leetcode.com/uploads/2022/11/24/p2example11.png" style="width: 531px; height: 121px;" />
