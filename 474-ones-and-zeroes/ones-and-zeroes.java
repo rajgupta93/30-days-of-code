@@ -1,6 +1,6 @@
 class Solution {
     public int findMaxForm(String[] strs, int m, int n) {
-        int[][][] memo = new int[strs.length][m+1][n+1];
+        int[][][] memo = new int[strs.length][m+1][n+1]; // memo[i][j][k] = max number of strings we can form using first i strings with j 0's and k 1's
 
         for(int i =0; i < strs.length; i++) {
             for(int j =0; j < m+1; j++) {
