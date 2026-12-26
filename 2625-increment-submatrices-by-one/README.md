@@ -13,11 +13,20 @@
 <img alt="" src="https://assets.leetcode.com/uploads/2022/11/24/p2example11.png" style="width: 531px; height: 121px;" />
 <pre>
 <strong>Input:</strong> n = 3, queries = [[1,1,2,2],[0,0,1,1]]
-<strong>Output:</strong> [[1,1,0],[1,2,1],[0,1,1]]
+<strong>Output:</strong> [[1,1,0],[1,2,
+
+
+
+1],[0,1,1]]
 <strong>Explanation:</strong> The diagram above shows the initial matrix, the matrix after the first query, and the matrix after the second query.
 - In the first query, we add 1 to every element in the submatrix with the top left corner (1, 1) and bottom right corner (2, 2).
 - In the second query, we add 1 to every element in the submatrix with the top left corner (0, 0) and bottom right corner (1, 1).
 </pre>
+
+
+
+
+
 
 <p><strong class="example">Example 2:</strong></p>
 <img alt="" src="https://assets.leetcode.com/uploads/2022/11/24/p2example22.png" style="width: 261px; height: 82px;" />
